@@ -1,2 +1,39 @@
-# xiaokangxxs-home-in-glyphs
-家在字里｜给我一个姓、一座故乡，把汉字的笔画盖成屋檐、院子和回家的路。An Agent Skill for building miniature hometowns from Chinese glyphs.
+<div align="center">
+<h1>家在字里</h1>
+<p><strong>把回家的路，藏进自己的姓</strong></p>
+<p>Home in Glyphs · 以真实字形搭建微缩家乡的 Agent Skill</p>
+<p><a href="./SKILL.md">使用技能</a> · <a href="./README.en.md">English</a> · <a href="#星标记录">星标记录</a></p>
+</div>
+
+![家在字里：屋檐、院墙与回家的路](./assets/cover.svg)
+
+## 不是给字贴一层风景
+
+正看是字，靠近了才看见屋檐、门廊和一盏灯。屋顶和墙就是笔画，巷子里的空隙也是字的一部分。作品要先能认字，再值得细看。
+
+**一组输入：**「我姓康，家乡唐县。」  
+**一种做法：** 把「唐」下面的口围成院子；切到「康」时，屋檐和灯不动，屋檐下的笔画变成回家的路。这是造型上的联想，不是字源考据。
+
+| 场景 | 设计路线 |
+| --- | --- |
+| 康 × 唐县 | 两张同构图；只在可重合的屋檐下换景 |
+| 王 × 保定 | 单张。保住三横一竖，让水岸的细节为字服务 |
+| 欧阳 × 任意家乡 | 保留完整复姓；不偷删、不强造合体字 |
+
+[查看三组可直接复用的示例输入](./examples/README.md)。
+
+## 怎么用
+
+1. 把本仓库的 `SKILL.md` 交给支持 Agent Skill 的宿主。
+2. 给一句「我的姓＋家乡」，按需加经过授权的照片或一段记忆。
+3. 有图像工具则输出带实际尺寸的成品；没有则给明确标注的矢量草图，不冒充实景。
+
+首版插图为原创矢量概念样稿，不代表真实住宅，不宣称已经验证分享率。
+
+## 星标记录
+
+[查看这个仓库的真实 Star History](https://star-history.com/#xiaokangxxs/xiaokangxxs-home-in-glyphs&Date)。数据不足不绘制假趋势。
+
+## 字形与素材
+
+样稿采用 [Noto Serif CJK](https://github.com/notofonts/noto-cjk) 字形轮廓（此处不分发字体文件）。插图是原创排版和矢量绘制，不含上传的照片或私人地址。
