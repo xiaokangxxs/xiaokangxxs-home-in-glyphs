@@ -1,40 +1,56 @@
-<div align="center">
+<p align="right"><strong>简体中文</strong>　·　<a href="README.en.md">English</a></p>
 
-<h1>家在字里</h1>
+<h1 align="center">家在字里</h1>
 
-**我把家乡和自己的姓，盖在了同一个屋檐下。**
+<p align="center"><strong>远看是姓，近看是家。</strong></p>
 
-`HOME IN GLYPHS` &nbsp; · &nbsp; [English](README.en.md) &nbsp; · &nbsp; [使用 Skill](SKILL.md) &nbsp; · &nbsp; [样例输入](examples/README.md)
+<p align="center"><a href="assets/collection/01-pair.jpg"><img width="100%" src="assets/collection/cover.jpg" alt="家在字里：由汉字轮廓搭起来的家乡微缩藏品"></a></p>
 
-</div>
+<p align="center"><a href="SKILL.md">打开 Skill</a>　·　<a href="examples/README.md">复制一句开始做</a>　·　<a href="references/collection-production.md">制作及验收指南</a></p>
 
-<p align="center"><a href="assets/gallery/tang-kang.jpg"><img src="assets/gallery/tang-kang-preview.jpg" width="100%" alt="唐、康两座暮色微缩建筑：同一个屋檐和灯，左为方院，右为岔路"></a></p>
+## 一件藏品，两种观看距离
 
-<p align="center"><sub>01 &nbsp;／&nbsp; 康 · 唐县 &nbsp; · &nbsp; <a href="assets/gallery/tang-kang.jpg">查看原图 1536 × 1024</a></sub></p>
+从远处先读出一个姓，再去看一块砖、一道门槛或一处天井。屋顶、墙和路真的是笔画；留在笔画之间的空白也必须是原来那个字的一部分。
 
-## 屋檐不动，下半个字换成回家的路
+「全貌」和「局部」是同一张图。右边用的是左侧原图的一块**直接裁切**。找找唐县图里的红棚，下面有一杆秤，还有一篮枣。
 
-左边是「唐」，下面的「口」围成院子。右边是「康」，院子散开，内侧的笔画成了几条回家的路。画面切过去时，北方灰瓦屋檐和檐下那盏灯还在原处。共用的是画面里的轮廓，不是两个字的字源。
+<p align="center"><a href="assets/collection/01-pair.jpg"><img width="100%" src="assets/collection/01-pair.jpg" alt="01 康 · 唐县，完整字形和同源细节对照"></a></p>
 
-字不是印在房子上的。**屋顶、院墙和石径就是笔画，笔画之间的缝是巷子。** 放远看先看到字，靠近了才发现里面有人回家。
+<p align="center"><sub>01　康 · 河北唐县　/　<a href="assets/collection/01-source.jpg">打开原图</a>　·　<a href="assets/collection/01-detail.jpg">打开同源细节</a></sub></p>
 
-## 02 ／ 王 · 保定
+## 收藏册
 
-<p align="center"><a href="assets/gallery/wang-baoding.jpg"><img src="assets/gallery/wang-baoding-preview.jpg" width="520" alt="用三排灰瓦与一条中轴石径构成王字的北方微缩院落"></a></p>
+<p align="center">
+<a href="assets/collection/02-pair.jpg"><img width="31%" src="assets/collection/02-overview.jpg" alt="02 林 · 福州"></a>
+<a href="assets/collection/03-pair.jpg"><img width="31%" src="assets/collection/03-overview.jpg" alt="03 吕 · 泉州"></a>
+<a href="assets/collection/04-pair.jpg"><img width="31%" src="assets/collection/04-overview.jpg" alt="04 田 · 徽州"></a>
+</p>
 
-没有合适的共形，就不硬凑对照。三排灰瓦在轴线上铺开，中间只留一条石径，檐灯照亮脚下这一小截路。保定是布景的灵感，不对应任何一户真实住宅。  
-[打开原图](assets/gallery/wang-baoding.jpg)
+| 藏品 | 远看 | 近看 |
+| :--- | :--- | :--- |
+| [02　林 · 福州](assets/collection/02-pair.jpg) | 两个「木」隔缝相望，不让屋檐合并它们。 | [竹筛里的茉莉](assets/collection/02-detail.jpg) |
+| [03　吕 · 泉州](assets/collection/03-pair.jpg) | 上下两个完整的「口」，让院落的留白成为结构。 | [院里的茶和门边的猫](assets/collection/03-detail.jpg) |
+| [04　田 · 徽州](assets/collection/04-pair.jpg) | 外框完整，中间十字把空地分成四部分。 | [檐下两人共撑一把红伞](assets/collection/04-detail.jpg) |
 
-> 两组是由技能流程制作的 AI 微缩摄影风格成品，不是实地照片。复杂字的建筑轮廓会作艺术取舍；[标准字形设计稿](assets/cover.svg)另存供对照。
+这五组是 AI 创作的微缩摄影风格作品。地名决定选用哪些地方材质，构图是虚构的，并不指认某户住宅。画面不解释字源。[取景依据](references/collection-production.md#公开来源)　·　[早期暮色作品](examples/README.md#早期存档)
 
-## 试试你的姓和家乡
+## 如果姓氏有两个字
 
-> 我姓康，老家在河北保定唐县。做一对图，要保住同一盏檐灯。
+<p align="center"><a href="assets/collection/05-pair.jpg"><img width="100%" src="assets/collection/05-pair.jpg" alt="05 欧阳 · 江西吉安，两个完整字形与檐下木门的同源细节"></a></p>
 
-1. 在支持 Agent Skills 的环境载入 [`SKILL.md`](SKILL.md)，给出姓和家乡。授权照片和一句记忆都可以选填。
-2. 先核字形再做场景。能复用同一屋檐或其他明显结构才做双幅；否则出单幅。复姓保留两个完整的字。
-3. 验收时把图缩到手机宽看：还能认出字、没有凭空多笔，双幅的灯和机位不跳，才交付原图。
+**05　欧阳 · 江西吉安**：两个字各自完整，中间那道缝不能抹掉。门藏在「欧」的转角里，右边放大的门格就是左图的那一扇。[原图](assets/collection/05-source.jpg)　·　[局部](assets/collection/05-detail.jpg)
 
-[三组可复制的输入与验收示例](examples/README.md) · [星标历史（实时）](https://star-history.com/#xiaokangxxs/xiaokangxxs-home-in-glyphs&Date)
+## 给它一个姓、一座城
 
-<sub>设计稿字形使用 <a href="https://github.com/notofonts/noto-cjk">Noto Serif CJK</a>。仓库不分发字体文件，也不包含真人照片或私人地址。</sub>
+把 [SKILL.md](SKILL.md) 导入支持 Agent Skills 的助手，或直接把技能内容粘贴给能生图、看图的助手。然后发一句：
+
+```text
+我姓康，家乡是河北保定唐县。做一张家乡藏品，
+先看得到完整的康字，再从同一张图里放大一处细节。
+```
+
+不需要地图、家庭照片或住址。想起小时候的一件东西，可以再补一句。不补也能做。先依据真字形搭出无字模型，确认缩小后还能读，再排版。[更多样例和复姓边界](examples/README.md)
+
+## Star History
+
+[星标趋势 ↗](https://www.star-history.com/?repos=xiaokangxxs%2Fxiaokangxxs-home-in-glyphs&type=date)　·　[GitHub 星标页](https://github.com/xiaokangxxs/xiaokangxxs-home-in-glyphs/stargazers)

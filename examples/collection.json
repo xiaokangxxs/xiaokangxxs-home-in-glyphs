@@ -1,0 +1,15 @@
+{
+  "edition": "家乡藏品",
+  "disclosure": "AI 生成的微缩摄影风格作品。地方建筑和物产用于构思，不指认实景住处或人物，不解释字源。",
+  "source_px": [1086, 1448],
+  "cards_px": [1200, 1600],
+  "pair_px": [1344, 912],
+  "detail_crop": "Normalized x, y, width, height; from the original image before scaling.",
+  "items": [
+    {"id":"01","title":"康 · 河北唐县","caption":"拐进石巷，红棚下正有人称枣。","crop":[0.412,0.509,0.280,0.193],"reference":"https://www.tangxian.gov.cn/content-1152-393418.html"},
+    {"id":"02","title":"林 · 福建福州","caption":"竹匾里，有人在分拣茉莉花。","crop":[0.551,0.258,0.305,0.300],"reference":"https://www.fuzhou.gov.cn/zgfzzt/zjrc/mdfc/shsssb/202609/t20260921_5374152.htm"},
+    {"id":"03","title":"吕 · 福建泉州","caption":"茶刚端进下院，猫先占了门槛。","crop":[0.394,0.596,0.400,0.286],"reference":"https://szb.qzwb.com/pc/cons/202408/23/content_97301.html"},
+    {"id":"04","title":"田 · 安徽徽州","caption":"池水还映着瓦檐，门前有人共撑一把伞。","crop":[0.281,0.606,0.386,0.256],"reference":"https://whc.unesco.org/zh/list/1002"},
+    {"id":"05","title":"欧阳 · 江西吉安","caption":"檐下那扇木门，藏在「欧」的转角里。","crop":[0.259,0.405,0.246,0.229],"reference":"https://ltxc.hnu.edu.cn/info/1017/1274.htm"}
+  ]
+}
