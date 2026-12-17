@@ -1,10 +1,11 @@
 # Home in Glyphs · English guide
 
-See [SKILL.md](SKILL.md) for the version registered as an Agent Skill. It takes a Chinese surname and a hometown, then makes a miniature whose physical structure reads as that surname.
+The registered instructions are in [SKILL.md](SKILL.md). Start with a Chinese surname and a hometown. The physical scene reads as the surname from a distance. One detail, cropped from the same picture, shows what makes the place distinctive.
 
-1. Obtain an accurate font outline. Preserve hooks, intersections, enclosed spaces, and the gap between characters in a compound surname.
-2. Verify a visible regional cue and choose a specific material logic. A brick arcade can be a stroke; an accidental fence cannot. Use a single visible object or moment that belongs in the scene, without asserting a private story or address.
-3. Generate one text-free portrait plate, not a photograph clipped inside a printed letter. Check the result unlabeled at 240 px wide, then scrutinize real contacts, texture and light. Repair failures rather than letting a caption carry a misshapen glyph.
-4. Freeze the plate. Cut the detail from those very pixels and typeset the caption separately. Never regenerate a second image and imply it is a crop.
+1. **Keep the character intact.** Use an accurate, locale-appropriate glyph outline as the ground plan. Keep hooks, enclosed spaces, intersections and the gap between characters of a compound surname. If the scene gets crowded, remove props or lower structures, not strokes.
+2. **Start with one supported clue about the place.** Find a published municipal, heritage or venue reference for a visible feature. Decide how it becomes a stroke: a wall, passage, bank or section of terrain. Create a single small event without claiming a specific home, family history, dialect or custom.
+3. **Give the piece a light of its own.** Render a wordless 3:4 miniature with restrained pile-up, material-specific color and believable contact. A broad, directional natural key and soft bounce keep both strokes and shadows readable. Warmth should come from the materials or the hour, not from a sepia filter. Pick a camera height that preserves counters rather than hiding them behind tall roofs.
+4. **Look twice.** Read the raw glyph at 240 px wide without its label. Inspect all structure and contact cues at full size. Freeze the accepted source. Crop the detail from those same pixels and rescale proportionally. Typeset readable captions afterward.
+5. **Deliver honestly.** Reopen files, check the actual dimensions and state they are AI miniature artworks, not measured maps, authentic photographs or private residences. If you cannot render or inspect the images, do not pretend a prompt is a finished picture. Show the main image only if the user requests one file.
 
-Default delivery: a 3:4 text-free plate and a comparison with an authentic crop. Share the actual dimensions. Label the fictional miniature as AI-generated, not a photo of a physical object or a real home. [Ten examples](examples/README.md) · [Production playbook](references/prompt-playbook.md).
+[Production playbook](references/prompt-playbook.md) · [Examples](examples/README.md)
