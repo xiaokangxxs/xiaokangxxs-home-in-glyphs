@@ -1,56 +1,56 @@
-<p align="right"><a href="README.md">简体中文</a>　·　<strong>English</strong></p>
+<p align="right"><a href="README.md">简体中文</a> · <strong>English</strong></p>
 
-<h1 align="center">Home in Glyphs</h1>
+# Home in Glyphs
 
-<p align="center"><strong>From afar, a surname. Up close, home.</strong></p>
+<p align="center"><a href="assets/atlas/01-pair.jpg"><img src="assets/atlas/cover.jpg" width="100%" alt="Home in Glyphs：十个姓，十种回家的路"></a></p>
 
-<p align="center"><a href="assets/collection/01-pair.jpg"><img width="100%" src="assets/collection/cover.jpg" alt="Home in Glyphs, a collection of miniature hometown scenes built on Chinese character outlines"></a></p>
+Ten new miniature portraits, from a northern hill road to a stained-glass window in Guangzhou’s Xiguan district. The roofs, lanes and open spaces **build** the character. Look twice: the detail is a crop, never a second generated view.
 
-<p align="center"><a href="SKILL.en.md">Open the skill</a>　·　<a href="examples/README.md">Try a prompt</a>　·　<a href="references/collection-production.md">Production notes</a></p>
+[Get the skill](SKILL.en.md) · [Browse all ten](examples/README.md) · [Prompt playbook](references/prompt-playbook.md) · [Download repository](https://github.com/xiaokangxxs/xiaokangxxs-home-in-glyphs/archive/refs/heads/main.zip)
 
-## One piece, two views
+<p align="center"><a href="assets/atlas/01-pair.jpg"><img src="assets/atlas/01-pair.jpg" width="100%" alt="Fresh Kang plate and crop cut from the same original"></a></p>
 
-From across the room, read a surname. Up close, see how a brick meets a threshold or how daylight reaches a courtyard. The roofs, walls and paths form the strokes. The spaces in between are part of the character.
-
-The close detail is **cropped from the same image**, not generated as another scene. In the Tang County piece, look under the red canopy for the scales and a basket of jujubes.
-
-<p align="center"><a href="assets/collection/01-pair.jpg"><img width="100%" src="assets/collection/01-pair.jpg" alt="Kang, Tang County: the whole character and a detail from the same image"></a></p>
-
-<p align="center"><sub>01　康 · Tang County, Hebei　/　<a href="assets/collection/01-source.jpg">Full image</a>　·　<a href="assets/collection/01-detail.jpg">Same-image detail</a></sub></p>
+[Full plate](assets/atlas/01-source.jpg) · [Detail](assets/atlas/01-detail.jpg)
 
 ## The collection
 
-<p align="center">
-<a href="assets/collection/02-pair.jpg"><img width="31%" src="assets/collection/02-overview.jpg" alt="Lin, Fuzhou"></a>
-<a href="assets/collection/03-pair.jpg"><img width="31%" src="assets/collection/03-overview.jpg" alt="Lü, Quanzhou"></a>
-<a href="assets/collection/04-pair.jpg"><img width="31%" src="assets/collection/04-overview.jpg" alt="Tian, the Huizhou region"></a>
-</p>
+### Materials and water
 
-| Piece | At a distance | Up close |
-| :--- | :--- | :--- |
-| [02　林 · Fuzhou](assets/collection/02-pair.jpg) | Two complete 木 forms with their gap still visible. | [Jasmine on a bamboo tray](assets/collection/02-detail.jpg) |
-| [03　吕 · Quanzhou](assets/collection/03-pair.jpg) | Two separate courts make the character's two open counters. | [Tea in the courtyard and a cat at the door](assets/collection/03-detail.jpg) |
-| [04　田 · Huizhou region](assets/collection/04-pair.jpg) | A closed frame, divided into four open areas by a cross. | [Two people sharing a red umbrella](assets/collection/04-detail.jpg) |
+<p align="center"><a href="examples/README.md"><img src="assets/atlas/gallery-1.jpg" width="100%" alt="Materials and water"></a></p>
 
-These are AI-generated miniature photography-style artworks. Regional materials are grounded in public references; the pictured buildings and households are imagined. No etymological claims are made. [Sources](references/collection-production.md#公开来源) · [Earlier dusk pieces](examples/README.md#早期存档)
+[01 Kang · Tang County](assets/atlas/01-pair.jpg) · [02 Lin · Fuzhou](assets/atlas/02-pair.jpg) · [03 Lü · Quanzhou](assets/atlas/03-pair.jpg) · [04 Tian · Huizhou](assets/atlas/04-pair.jpg)
 
-## When a surname has two characters
+### From courtyards to crossing points
 
-<p align="center"><a href="assets/collection/05-pair.jpg"><img width="100%" src="assets/collection/05-pair.jpg" alt="05 Ouyang in Ji'an, Jiangxi: two complete characters and a cropped detail of their wooden door"></a></p>
+<p align="center"><a href="examples/README.md"><img src="assets/atlas/gallery-2.jpg" width="100%" alt="From courtyards to crossing points"></a></p>
 
-**05　欧阳 · Ji’an, Jiangxi.** Both characters keep their full shape and the gap between them. The lattice door in the close-up is the same one tucked into 欧 on the left. [Full image](assets/collection/05-source.jpg)　·　[Detail](assets/collection/05-detail.jpg)
+[05 Ouyang · Ji’an](assets/atlas/05-pair.jpg) · [06 Jiang · Suzhou](assets/atlas/06-pair.jpg) · [07 Ma · Xi’an](assets/atlas/07-pair.jpg)
+
+### Doorsteps and daily craft
+
+<p align="center"><a href="examples/README.md"><img src="assets/atlas/gallery-3.jpg" width="100%" alt="Doorsteps and daily craft"></a></p>
+
+[08 Wang · Beijing](assets/atlas/08-pair.jpg) · [09 Li · Chengdu](assets/atlas/09-pair.jpg) · [10 He · Guangzhou](assets/atlas/10-pair.jpg)
 
 ## Make your own
 
-Load [SKILL.md](SKILL.md) or paste the [English instructions](SKILL.en.md) into an assistant that can generate and inspect images. Then give it a surname and a hometown:
-
 ```text
-My surname is 康, and my hometown is Tang County, Hebei.
-Show the complete character, then zoom into one detail of that same piece.
+I’m Kang, and home is Tang County, Hebei. Build a miniature that reads as 康. Make a detail card cropped from the same image.
 ```
 
-An object or a short memory is optional; a home address is not needed. Start with a verified glyph, make the wordless scene, check whether it reads at phone size, then add typography. [More prompts](examples/README.md)
+Load the skill in an image-capable assistant. Browse the examples for original plates, captions and regional sources. All ten images are AI miniature artwork, not physical photographs or depictions of private homes.
+
+[Previous edition](examples/README.md#archive) · [Contributing](CONTRIBUTING.md) · [Changelog](CHANGELOG.md)
+
 
 ## Star History
 
-[Live stars ↗](https://www.star-history.com/?repos=xiaokangxxs%2Fxiaokangxxs-home-in-glyphs&type=date)　·　[GitHub stargazers](https://github.com/xiaokangxxs/xiaokangxxs-home-in-glyphs/stargazers)
+<a href="https://www.star-history.com/?repos=xiaokangxxs%2Fxiaokangxxs-home-in-glyphs&amp;type=date&amp;legend=top-left">
+ <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=xiaokangxxs/xiaokangxxs-home-in-glyphs&amp;type=date&amp;legend=top-left&amp;theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=xiaokangxxs/xiaokangxxs-home-in-glyphs&amp;type=date&amp;legend=top-left" />
+  <img alt="GitHub Star History for 家在字里" src="https://api.star-history.com/chart?repos=xiaokangxxs/xiaokangxxs-home-in-glyphs&amp;type=date&amp;legend=top-left" />
+ </picture>
+</a>
+
+[GitHub stargazers](https://github.com/xiaokangxxs/xiaokangxxs-home-in-glyphs/stargazers)

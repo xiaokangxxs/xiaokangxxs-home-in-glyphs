@@ -1,0 +1,306 @@
+{
+  "edition": "十个姓，十种回家的路",
+  "items": [
+    {
+      "id": "01",
+      "title": "康 · 河北唐县",
+      "short": "康 · 唐县",
+      "english": "Kang · Tang County",
+      "input": "姓康，家乡河北唐县。",
+      "caption": "蓝门外，枣从小篮滚到了台阶上。",
+      "crop": [
+        0.455,
+        0.268,
+        0.23,
+        0.199
+      ],
+      "source_url": "https://www.tangxian.gov.cn/content-1152-393418.html",
+      "source_label": "唐县人民政府",
+      "cue": "太行山地石材意象、唐县枣。浅暖砾石先读字，近看落在冷蓝木门和红枣。",
+      "source_px": [
+        1086,
+        1448
+      ],
+      "sha256": {
+        "source": "a8277b181c4263ffaf6e4b499ad1d12af6817e0067dc463129c2ca59c87c3fb7",
+        "detail": "b9d37b04b14ce7f62f6feb46e741150a19497ded40d8a6d1622a3a1a1fe4e400",
+        "overview": "043c823b158b4b172f22e37cdd48dea9df3c0f582c61aff63a19504dd248c7b5",
+        "pair": "47f3a6d322841f8dabe6278e7e795f427eb2202d1838ce1d1f435cbb6216ee43"
+      }
+    },
+    {
+      "id": "02",
+      "title": "林 · 福建福州",
+      "short": "林 · 福州",
+      "english": "Lin · Fuzhou",
+      "input": "姓林，家乡福建福州。",
+      "caption": "斜放的白碟旁，茉莉落在湿石上。",
+      "crop": [
+        0.603,
+        0.602,
+        0.188,
+        0.215
+      ],
+      "source_url": "https://www.fuzhou.gov.cn/zgfzzt/zjrc/mdfc/shsssb/202609/t20260921_5374152.htm",
+      "source_label": "福州市人民政府",
+      "cue": "茉莉来源公开资料；马鞍墙由福州古厝启发。深青、石灰与透湿石板区隔。",
+      "source_px": [
+        1086,
+        1448
+      ],
+      "sha256": {
+        "source": "61aad0fed610f1dee6f73bdeb9b25dc38ae2a156d25d9274c89afe5cd8d9f722",
+        "detail": "4ac7433286216931048d97e4ea81501bd53154749891a9927fd00c852c022163",
+        "overview": "3f3c79b86e30d7c2d47257678a9d8ddca741951a7846f9fcd897c0c0f0648de4",
+        "pair": "53829b66926a78a8237165bd72f0fb002a46473ea48bb1f81cc811f038becde8"
+      }
+    },
+    {
+      "id": "03",
+      "title": "吕 · 福建泉州",
+      "short": "吕 · 泉州",
+      "english": "Lü · Quanzhou",
+      "input": "姓吕，家乡福建泉州。",
+      "caption": "红砖门槛边，留着一件未拆的小包裹。",
+      "crop": [
+        0.333,
+        0.764,
+        0.313,
+        0.17
+      ],
+      "source_url": "https://quanzhou.gov.cn/lyb/lysy/mnjz/201510/t20151025_176994.htm",
+      "source_label": "泉州市人民政府",
+      "cue": "红砖、白石墙脚与燕尾脊借自闽南民居；小黄包裹仅是想象生活。",
+      "source_px": [
+        1086,
+        1448
+      ],
+      "sha256": {
+        "source": "229e348749a4c8b7af2f549964c1f902d9c5fac767a21ecbc048c5d7e437aa84",
+        "detail": "cf1c75bc7ffe3a7fbb8212aee47742cbc6216897900f54d54a9dff5e0f30f1ba",
+        "overview": "6480253465f807030945564ed512ba6b0ef5ac9bbbeeda19cce00c1bcecf20d4",
+        "pair": "e6a372b87a33916b1e65025ac7370e5462d7ff5509ec0a54edaa25caa5d27b3a"
+      }
+    },
+    {
+      "id": "04",
+      "title": "田 · 皖南徽州",
+      "short": "田 · 徽州",
+      "english": "Tian · Huizhou",
+      "input": "姓田，家乡皖南徽州。",
+      "caption": "一艘白纸船，停在天井排水口旁。",
+      "crop": [
+        0.536,
+        0.622,
+        0.26,
+        0.186
+      ],
+      "source_url": "https://whc.unesco.org/zh/list/1002",
+      "source_label": "UNESCO 皖南古村落",
+      "cue": "皖南院落地域意象与灰瓦；雨后折纸小舟为创作，不声称某地家庭传统。",
+      "source_px": [
+        1086,
+        1448
+      ],
+      "sha256": {
+        "source": "2c80d92b3abab7bc6a121545ba8347f15083d5bb830fb8b0c04930d41a28a7f9",
+        "detail": "f31b8d71e6507a52c96bd92e88a65b748fb951f6784ba9be5329a0245f7e617d",
+        "overview": "b25b253bee39e9213f79e99f8a1bea7bb51ce7bb3467dc64213f12dcbf9ce2be",
+        "pair": "fa65765905a6b9a56e84bd274edbb3289cff2d03040ebdf2ecc02f75083c68aa"
+      }
+    },
+    {
+      "id": "05",
+      "title": "欧阳 · 江西吉安",
+      "short": "欧阳 · 吉安",
+      "english": "Ouyang · Ji’an",
+      "input": "姓欧阳，家乡江西吉安。",
+      "caption": "院里的风筝，还等着剪纸铺完。",
+      "crop_px": [
+        763,
+        752,
+        1041,
+        992
+      ],
+      "source_url": "https://paper.people.com.cn/rmrb/pc/content/202502/17/content_30057113.html",
+      "source_label": "人民日报：庐陵建筑",
+      "crop": [
+        0.7025783,
+        0.519337,
+        0.2559853,
+        0.1657459
+      ],
+      "source_px": [
+        1086,
+        1448
+      ],
+      "sha256": {
+        "source": "71a54143828e5be47f8a07c6a23e0e70023441fa33e1e057219ce50aa6feed41",
+        "detail": "7fdce967a0f4ff9de1f42fe561d5359b593930bcbf8b60e003f9f49fdb0ffa28",
+        "overview": "b82fe774c7661268a9b5376c718651d24d7876161bcb36cb76e90610b22c82da",
+        "pair": "c8b46c3adb6b3c78a75f908fe5ef91c3160df21a2f4410d0893468819662b1bd"
+      }
+    },
+    {
+      "id": "06",
+      "title": "江 · 江苏苏州",
+      "short": "江 · 苏州",
+      "english": "Jiang · Suzhou",
+      "input": "姓江，家乡江苏苏州。",
+      "caption": "船刚靠近石阶，岸边的人便伸手接篮。",
+      "crop_px": [
+        312,
+        625,
+        619,
+        848
+      ],
+      "source_url": "https://water.suzhou.gov.cn/slj/gsq/202512/f62cb034b64749a780f78ca7a50f824a.shtml",
+      "source_label": "苏州市水务局：平江路",
+      "crop": [
+        0.2872928,
+        0.4316298,
+        0.2826888,
+        0.1540055
+      ],
+      "source_px": [
+        1086,
+        1448
+      ],
+      "sha256": {
+        "source": "ccc92e38be5952ab31ab6e0775e55ae11c257884d9dc32b451fda6cab8b813ac",
+        "detail": "e40dfeaabad4e47376935363e4cedfd5f59a50acebc99b678c9d25d82d4e563f",
+        "overview": "42e281b22ac2dd02909de425188537f84778ff89c328e958b2cc377a96f66cc2",
+        "pair": "aba62ac287f4138bdc59a8b9a9d2d4b7b6dd4eb1f116426a33f2ab0a9ca9be1d"
+      }
+    },
+    {
+      "id": "07",
+      "title": "马 · 陕西西安",
+      "short": "马 · 西安",
+      "english": "Ma · Xi’an",
+      "input": "姓马，家乡陕西西安。",
+      "caption": "城墙拐了个弯，面摊还没收。",
+      "crop_px": [
+        218,
+        784,
+        546,
+        1024
+      ],
+      "source_url": "https://qjxq.xa.gov.cn/zjqj/gyqj/tsqj/5df21c5565cbd81235fc1efa.html",
+      "source_label": "西安曲江：城墙",
+      "crop": [
+        0.2007366,
+        0.5414365,
+        0.3020258,
+        0.1657459
+      ],
+      "source_px": [
+        1086,
+        1448
+      ],
+      "sha256": {
+        "source": "94270ff88445b8114b9b54d264c48c0a5226b17b29e14776f5bc763929b68d39",
+        "detail": "5fe82a4ee3411d010c95fb85e1e498ba5629b803f0415598baaac7240f956389",
+        "overview": "888d58ff84b588f418fe063649796566d8dc4679a3d381221003f3aeda6d9d54",
+        "pair": "dbdcbd98625508b9bb9a99a1bc27ba0ad15949a2dcf9af7489ccf7cb25312eb8"
+      }
+    },
+    {
+      "id": "08",
+      "title": "王 · 北京",
+      "short": "王 · 北京",
+      "english": "Wang · Beijing",
+      "input": "姓王，家乡北京。",
+      "caption": "红门边递来一串糖葫芦，车先靠墙。",
+      "crop_px": [
+        413,
+        560,
+        813,
+        850
+      ],
+      "source_url": "https://ghzrzyw.beijing.gov.cn/zhengwuxinxi/zxzt/mcbhdjt/yjnr/202105/t20210501_2380481.html",
+      "source_label": "北京市规划自然资源委：胡同",
+      "crop": [
+        0.3802947,
+        0.3867403,
+        0.3683241,
+        0.2002762
+      ],
+      "source_px": [
+        1086,
+        1448
+      ],
+      "sha256": {
+        "source": "85a7f0decec516fa8f4d3bbc178f986959dd0015794fe36a83c95b669cab0afe",
+        "detail": "1e54aa4a4da49b1b006f7d4937ba9efd9731e5f1399b16f445df74a8e031b42c",
+        "overview": "1f283ec306f5fea4b4e6ba1b8cd22eaaf78fd1e97ee394296ff5e1ca930cdbbc",
+        "pair": "23dd3fa366332b66562df5964faf85473ebdca23b67d202840bd7209db932b4d"
+      }
+    },
+    {
+      "id": "09",
+      "title": "李 · 四川成都",
+      "short": "李 · 成都",
+      "english": "Li · Chengdu",
+      "input": "姓李，家乡四川成都。",
+      "caption": "长嘴壶一倾，茶进了盖碗。",
+      "crop_px": [
+        285,
+        653,
+        705,
+        1013
+      ],
+      "source_url": "https://epaper.scdaily.cn/shtml/scrb/20250815/330026.shtml",
+      "source_label": "四川日报：茶馆",
+      "render_file": "09-fixed.jpg",
+      "crop": [
+        0.2624309,
+        0.4509669,
+        0.3867403,
+        0.2486188
+      ],
+      "source_px": [
+        1086,
+        1448
+      ],
+      "sha256": {
+        "source": "90cf30f359a2300d88ae9f03870c485141f9853e614cb85ac18ee3e6c969f955",
+        "detail": "69ba5bbf8453bd3e5778625a1180428fe74f28e918aa9497d292f6bd22b6b4e8",
+        "overview": "a5997cd5e420f83defda9da2ca027fd893ceb2b9db141a2ef8ae424b022f2fae",
+        "pair": "116889da0e73ef0b9248df14c047fe961233668f450e8faceadaa6fbeb144b89"
+      }
+    },
+    {
+      "id": "10",
+      "title": "何 · 广东广州",
+      "short": "何 · 广州",
+      "english": "He · Guangzhou",
+      "input": "姓何，家乡广东广州。",
+      "caption": "匠人俯下身，把彩玻装进窗格。",
+      "crop_px": [
+        370,
+        565,
+        982,
+        1018
+      ],
+      "source_url": "https://wglj.gz.gov.cn/gzdt/wlzc/content/post_8913235.html",
+      "source_label": "广州市文旅局：满洲窗",
+      "crop": [
+        0.3406998,
+        0.3901934,
+        0.5635359,
+        0.3128453
+      ],
+      "source_px": [
+        1086,
+        1448
+      ],
+      "sha256": {
+        "source": "3e3471d96255dc1ab6348628f4739cec2f402ff213ca105aa93b83d1c687ed5f",
+        "detail": "864f7deafab35efe6d735460f58a8bd5cf00f0e3611cf536f191422ba6bd8056",
+        "overview": "4ed9003c591fabcffd15507f9ef72e58618ad733d350e887151fd0f653b28b44",
+        "pair": "ba89e3d75e4e44647ba6ab672f336e3507367d2892a5d54300f20185c46b48eb"
+      }
+    }
+  ]
+}

@@ -1,56 +1,56 @@
-<p align="right"><strong>简体中文</strong>　·　<a href="README.en.md">English</a></p>
+<p align="right"><strong>简体中文</strong> · <a href="README.en.md">English</a></p>
 
-<h1 align="center">家在字里</h1>
+# 家在字里
 
-<p align="center"><strong>远看是姓，近看是家。</strong></p>
+<p align="center"><a href="assets/atlas/01-pair.jpg"><img src="assets/atlas/cover.jpg" width="100%" alt="家在字里：十个姓，十种回家的路"></a></p>
 
-<p align="center"><a href="assets/collection/01-pair.jpg"><img width="100%" src="assets/collection/cover.jpg" alt="家在字里：由汉字轮廓搭起来的家乡微缩藏品"></a></p>
+同一个姓，远看是笔画，近看是一段生活。屋檐、石路和院子本身就是字，不是往字里贴一张风景图。右边放大的细节都能在左边的原图上找到。
 
-<p align="center"><a href="SKILL.md">打开 Skill</a>　·　<a href="examples/README.md">复制一句开始做</a>　·　<a href="references/collection-production.md">制作及验收指南</a></p>
+[打开 Skill](SKILL.md) · [十组样例与原图](examples/README.md) · [完整提示词与验收](references/prompt-playbook.md) · [下载仓库](https://github.com/xiaokangxxs/xiaokangxxs-home-in-glyphs/archive/refs/heads/main.zip)
 
-## 一件藏品，两种观看距离
+<p align="center"><a href="assets/atlas/01-pair.jpg"><img src="assets/atlas/01-pair.jpg" width="100%" alt="康 · 河北唐县：无字全貌与同图细节"></a></p>
 
-从远处先读出一个姓，再去看一块砖、一道门槛或一处天井。屋顶、墙和路真的是笔画；留在笔画之间的空白也必须是原来那个字的一部分。
+[康 · 唐县无字原图](assets/atlas/01-source.jpg) · [正面对应细节](assets/atlas/01-detail.jpg)
 
-「全貌」和「局部」是同一张图。右边用的是左侧原图的一块**直接裁切**。找找唐县图里的红棚，下面有一杆秤，还有一篮枣。
+## 新作 · 十个家乡
 
-<p align="center"><a href="assets/collection/01-pair.jpg"><img width="100%" src="assets/collection/01-pair.jpg" alt="01 康 · 唐县，完整字形和同源细节对照"></a></p>
+### 01 / 岩石、花香、红砖、水
 
-<p align="center"><sub>01　康 · 河北唐县　/　<a href="assets/collection/01-source.jpg">打开原图</a>　·　<a href="assets/collection/01-detail.jpg">打开同源细节</a></sub></p>
+<p align="center"><a href="examples/README.md"><img src="assets/atlas/gallery-1.jpg" width="100%" alt="01 / 岩石、花香、红砖、水"></a></p>
 
-## 收藏册
+[01 康 · 唐县](assets/atlas/01-pair.jpg) · [02 林 · 福州](assets/atlas/02-pair.jpg) · [03 吕 · 泉州](assets/atlas/03-pair.jpg) · [04 田 · 徽州](assets/atlas/04-pair.jpg)
 
-<p align="center">
-<a href="assets/collection/02-pair.jpg"><img width="31%" src="assets/collection/02-overview.jpg" alt="02 林 · 福州"></a>
-<a href="assets/collection/03-pair.jpg"><img width="31%" src="assets/collection/03-overview.jpg" alt="03 吕 · 泉州"></a>
-<a href="assets/collection/04-pair.jpg"><img width="31%" src="assets/collection/04-overview.jpg" alt="04 田 · 徽州"></a>
-</p>
+### 02 / 复姓并排，水路接岸
 
-| 藏品 | 远看 | 近看 |
-| :--- | :--- | :--- |
-| [02　林 · 福州](assets/collection/02-pair.jpg) | 两个「木」隔缝相望，不让屋檐合并它们。 | [竹筛里的茉莉](assets/collection/02-detail.jpg) |
-| [03　吕 · 泉州](assets/collection/03-pair.jpg) | 上下两个完整的「口」，让院落的留白成为结构。 | [院里的茶和门边的猫](assets/collection/03-detail.jpg) |
-| [04　田 · 徽州](assets/collection/04-pair.jpg) | 外框完整，中间十字把空地分成四部分。 | [檐下两人共撑一把红伞](assets/collection/04-detail.jpg) |
+<p align="center"><a href="examples/README.md"><img src="assets/atlas/gallery-2.jpg" width="100%" alt="02 / 复姓并排，水路接岸"></a></p>
 
-这五组是 AI 创作的微缩摄影风格作品。地名决定选用哪些地方材质，构图是虚构的，并不指认某户住宅。画面不解释字源。[取景依据](references/collection-production.md#公开来源)　·　[早期暮色作品](examples/README.md#早期存档)
+[05 欧阳 · 吉安](assets/atlas/05-pair.jpg) · [06 江 · 苏州](assets/atlas/06-pair.jpg) · [07 马 · 西安](assets/atlas/07-pair.jpg)
 
-## 如果姓氏有两个字
+### 03 / 门槛、茶与彩窗
 
-<p align="center"><a href="assets/collection/05-pair.jpg"><img width="100%" src="assets/collection/05-pair.jpg" alt="05 欧阳 · 江西吉安，两个完整字形与檐下木门的同源细节"></a></p>
+<p align="center"><a href="examples/README.md"><img src="assets/atlas/gallery-3.jpg" width="100%" alt="03 / 门槛、茶与彩窗"></a></p>
 
-**05　欧阳 · 江西吉安**：两个字各自完整，中间那道缝不能抹掉。门藏在「欧」的转角里，右边放大的门格就是左图的那一扇。[原图](assets/collection/05-source.jpg)　·　[局部](assets/collection/05-detail.jpg)
+[08 王 · 北京](assets/atlas/08-pair.jpg) · [09 李 · 成都](assets/atlas/09-pair.jpg) · [10 何 · 广州](assets/atlas/10-pair.jpg)
 
-## 给它一个姓、一座城
-
-把 [SKILL.md](SKILL.md) 导入支持 Agent Skills 的助手，或直接把技能内容粘贴给能生图、看图的助手。然后发一句：
+## 给它一个姓、一座家乡
 
 ```text
-我姓康，家乡是河北保定唐县。做一张家乡藏品，
-先看得到完整的康字，再从同一张图里放大一处细节。
+我姓康，家乡是河北唐县。把我的姓做成一件家乡微缩藏品，再从同一张图里放大一个细节。
 ```
 
-不需要地图、家庭照片或住址。想起小时候的一件东西，可以再补一句。不补也能做。先依据真字形搭出无字模型，确认缩小后还能读，再排版。[更多样例和复姓边界](examples/README.md)
+把技能导入支持生图与看图的助手，或粘贴技能正文后直接发这一句。默认交付 3:4 无字原图和同图细节对照。十组都是 AI 微缩摄影风格作品，地方资料用来核对取材，不把故事当历史，不对应某户真实住宅。
 
-## Star History
+[上一版五组图录](examples/README.md#旧作存档) · [提交新样例](CONTRIBUTING.md) · [版本记录](CHANGELOG.md)
 
-[星标趋势 ↗](https://www.star-history.com/?repos=xiaokangxxs%2Fxiaokangxxs-home-in-glyphs&type=date)　·　[GitHub 星标页](https://github.com/xiaokangxxs/xiaokangxxs-home-in-glyphs/stargazers)
+
+## 星标趋势 / Star History
+
+<a href="https://www.star-history.com/?repos=xiaokangxxs%2Fxiaokangxxs-home-in-glyphs&amp;type=date&amp;legend=top-left">
+ <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=xiaokangxxs/xiaokangxxs-home-in-glyphs&amp;type=date&amp;legend=top-left&amp;theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=xiaokangxxs/xiaokangxxs-home-in-glyphs&amp;type=date&amp;legend=top-left" />
+  <img alt="GitHub Star History for 家在字里" src="https://api.star-history.com/chart?repos=xiaokangxxs/xiaokangxxs-home-in-glyphs&amp;type=date&amp;legend=top-left" />
+ </picture>
+</a>
+
+[查看 GitHub 星标明细](https://github.com/xiaokangxxs/xiaokangxxs-home-in-glyphs/stargazers)

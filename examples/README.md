@@ -1,18 +1,22 @@
-# 可复制的输入 · Example inputs
+# 十组输入和成图
+每组的细节取自主图，不是新生成的第二张。画中人物、住处、事件皆为想象；链接用于核对地域材料。
+| 编号与输入 | 局部故事 | 成品 | 取材依据 |
+| :--- | :--- | :--- | :--- |
+| 01　姓康，家乡河北唐县。 | 蓝门外，枣从小篮滚到了台阶上。 | [原图](../assets/atlas/01-source.jpg) · [全貌](../assets/atlas/01-overview.jpg) · [局部](../assets/atlas/01-detail.jpg) · [对照](../assets/atlas/01-pair.jpg) | [唐县人民政府](https://www.tangxian.gov.cn/content-1152-393418.html) |
+| 02　姓林，家乡福建福州。 | 斜放的白碟旁，茉莉落在湿石上。 | [原图](../assets/atlas/02-source.jpg) · [全貌](../assets/atlas/02-overview.jpg) · [局部](../assets/atlas/02-detail.jpg) · [对照](../assets/atlas/02-pair.jpg) | [福州市人民政府](https://www.fuzhou.gov.cn/zgfzzt/zjrc/mdfc/shsssb/202609/t20260921_5374152.htm) |
+| 03　姓吕，家乡福建泉州。 | 红砖门槛边，留着一件未拆的小包裹。 | [原图](../assets/atlas/03-source.jpg) · [全貌](../assets/atlas/03-overview.jpg) · [局部](../assets/atlas/03-detail.jpg) · [对照](../assets/atlas/03-pair.jpg) | [泉州市人民政府](https://quanzhou.gov.cn/lyb/lysy/mnjz/201510/t20151025_176994.htm) |
+| 04　姓田，家乡皖南徽州。 | 一艘白纸船，停在天井排水口旁。 | [原图](../assets/atlas/04-source.jpg) · [全貌](../assets/atlas/04-overview.jpg) · [局部](../assets/atlas/04-detail.jpg) · [对照](../assets/atlas/04-pair.jpg) | [UNESCO 皖南古村落](https://whc.unesco.org/zh/list/1002) |
+| 05　姓欧阳，家乡江西吉安。 | 院里的风筝，还等着剪纸铺完。 | [原图](../assets/atlas/05-source.jpg) · [全貌](../assets/atlas/05-overview.jpg) · [局部](../assets/atlas/05-detail.jpg) · [对照](../assets/atlas/05-pair.jpg) | [人民日报：庐陵建筑](https://paper.people.com.cn/rmrb/pc/content/202502/17/content_30057113.html) |
+| 06　姓江，家乡江苏苏州。 | 船刚靠近石阶，岸边的人便伸手接篮。 | [原图](../assets/atlas/06-source.jpg) · [全貌](../assets/atlas/06-overview.jpg) · [局部](../assets/atlas/06-detail.jpg) · [对照](../assets/atlas/06-pair.jpg) | [苏州市水务局：平江路](https://water.suzhou.gov.cn/slj/gsq/202512/f62cb034b64749a780f78ca7a50f824a.shtml) |
+| 07　姓马，家乡陕西西安。 | 城墙拐了个弯，面摊还没收。 | [原图](../assets/atlas/07-source.jpg) · [全貌](../assets/atlas/07-overview.jpg) · [局部](../assets/atlas/07-detail.jpg) · [对照](../assets/atlas/07-pair.jpg) | [西安曲江：城墙](https://qjxq.xa.gov.cn/zjqj/gyqj/tsqj/5df21c5565cbd81235fc1efa.html) |
+| 08　姓王，家乡北京。 | 红门边递来一串糖葫芦，车先靠墙。 | [原图](../assets/atlas/08-source.jpg) · [全貌](../assets/atlas/08-overview.jpg) · [局部](../assets/atlas/08-detail.jpg) · [对照](../assets/atlas/08-pair.jpg) | [北京市规划自然资源委：胡同](https://ghzrzyw.beijing.gov.cn/zhengwuxinxi/zxzt/mcbhdjt/yjnr/202105/t20210501_2380481.html) |
+| 09　姓李，家乡四川成都。 | 长嘴壶一倾，茶进了盖碗。 | [原图](../assets/atlas/09-source.jpg) · [全貌](../assets/atlas/09-overview.jpg) · [局部](../assets/atlas/09-detail.jpg) · [对照](../assets/atlas/09-pair.jpg) | [四川日报：茶馆](https://epaper.scdaily.cn/shtml/scrb/20250815/330026.shtml) |
+| 10　姓何，家乡广东广州。 | 匠人俯下身，把彩玻装进窗格。 | [原图](../assets/atlas/10-source.jpg) · [全貌](../assets/atlas/10-overview.jpg) · [局部](../assets/atlas/10-detail.jpg) · [对照](../assets/atlas/10-pair.jpg) | [广州市文旅局：满洲窗](https://wglj.gz.gov.cn/gzdt/wlzc/content/post_8913235.html) |
 
-一组作品从一句话开始。下面的姓名元素仅作为演示，不指向真实客户或住址。家乡资料只用于公开可核实的材料和环境。
+主图尺寸和裁切值见 [atlas.json](atlas.json)。每张藏品卡 1200×1600，左右对照 1344×912。
 
-| 输入 | 先看哪里 | 成品 |
-| :--- | :--- | :--- |
-| 我姓康，家乡是河北唐县。把地形和走回家的路做成康字。 | 下部的分岔和中竖钩不要并成一条直路。 | [主图](../assets/collection/01-source.jpg) · [同源局部对照](../assets/collection/01-pair.jpg) |
-| 我姓林，家乡是福州。想看家乡古厝的材质。 | 两个木完整并排；保住中间缝，不用墙相连。 | [主图](../assets/collection/02-source.jpg) · [同源局部对照](../assets/collection/02-pair.jpg) |
-| 我姓吕，家乡是泉州。用红砖做两个院子。 | 两个口保持独立，像分别敞开的院落。 | [主图](../assets/collection/03-source.jpg) · [同源局部对照](../assets/collection/03-pair.jpg) |
-| 我姓田，家乡在徽州。想从上面看院子。 | 外框封住，十字连通，四块留白都能看清。 | [主图](../assets/collection/04-source.jpg) · [同源局部对照](../assets/collection/04-pair.jpg) |
-| 我姓欧阳，家乡在江西吉安。把门放在「欧」的转角里。 | 「欧」「阳」的字身和字间缝都保留；木门只是细节，不冒充新笔。 | [主图](../assets/collection/05-source.jpg) · [同源局部对照](../assets/collection/05-pair.jpg) |
-| 我姓欧阳，家乡只记得叫朝阳。 | 若地名归属会影响取景，先问哪一个朝阳。两个字按同字高和基线并列，不合成一个。 | 边界例，无成图。 |
+<a id="archive"></a>
+## 旧作存档
+- [上一版「家乡藏品」五组样例](https://github.com/xiaokangxxs/xiaokangxxs-home-in-glyphs/tree/a61b0744507da734a26b5ab307bca06309163043#收藏册)
+- [早期暮色方案及王字样例](https://github.com/xiaokangxxs/xiaokangxxs-home-in-glyphs/tree/20c69d64fb38977216477c1c21c3ecc5c7d255d4)
 
-远看一眼，缩到 240 px 还认得姓；放大后说得出哪一处生活细节来自同一张图。更复杂的姓名宁可减少立体细节，不删减汉字笔画。所有样图均是 AI 微缩摄影风格作品，非住宅档案或实物照片。
-
-## 早期存档
-
-[唐与康暮色对照](../assets/gallery/tang-kang.jpg)　·　[王 · 保定暮色单幅](../assets/gallery/wang-baoding.jpg)　·　[早期字形图](../assets/cover.svg)

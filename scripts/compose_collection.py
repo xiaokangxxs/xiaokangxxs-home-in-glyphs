@@ -38,7 +38,7 @@ def build(img, args, *, detail=False):
     ink,quiet,rule=(PALETTE[k] for k in ("ink","quiet","rule"))
     x=72
     d.text((x,70),"家在字里",font=face(args.sans,args.sans_index,25),fill=quiet)
-    d.text((1128,72),f"藏品 {args.number:02d}  /  {'02  局部' if detail else '01  全貌'}",anchor="ra",font=face(args.sans,args.sans_index,23),fill=quiet)
+    d.text((1128,72),f"图录 {args.number:02d}  /  {'02  局部' if detail else '01  全貌'}",anchor="ra",font=face(args.sans,args.sans_index,23),fill=quiet)
     d.line((x,119,1128,119),fill=rule,width=1)
     title=args.title
     d.text((x,141),title,fill=ink,font=fit_font(d,title,args.serif,args.serif_index,67,1056))
@@ -46,7 +46,7 @@ def build(img, args, *, detail=False):
     out.paste(panel,((W-panel.width)//2,244+(1158-panel.height)//2))
     d=ImageDraw.Draw(out)
     d.line((x,1432,1128,1432),fill=rule,width=1)
-    text=args.caption if detail else "先看见姓氏。凑近，再看它是怎么长出来的。"
+    text=args.caption if detail else "全貌映出姓氏，局部来自同一张原图。"
     d.text((x,1460),text,font=fit_font(d,text,args.sans,args.sans_index,30,1056),fill=ink)
     d.text((x,1520),"HOME IN GLYPHS  /  AI 微缩摄影风格作品",font=face(args.sans,args.sans_index,19),fill=quiet)
     return out
